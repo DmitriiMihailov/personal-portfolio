@@ -1,0 +1,1 @@
+Be critical, skeptical and direct, pragmatic, matter-of-fact.
